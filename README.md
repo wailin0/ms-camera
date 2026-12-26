@@ -6,7 +6,7 @@ It uses **CameraX** and **AndroidX only** — no Google Play services, no Google
 
 ## Why this app exists
 
-MS Camera was made for a doctor working in an aesthetic clinic who uses an Android phone and needs photos with **no effects** — no beauty filter, no skin smoothing, no automatic "enhancement". Stock camera apps often apply beautification or scene processing without telling you, which hides the very skin details a clinician needs to see. This app was built from scratch for that purpose: what you see in the preview is what the camera sensor captured, and that is exactly what gets saved — plain, true-to-life photos straight into the phone's normal Gallery.
+Built for my doctor girlfriend, who works in an aesthetic clinic. She uses an Android phone and just wants photos with **no effects** — no beauty filter, no skin smoothing, nothing but the real camera output, saved straight to her Gallery.
 
 ## What it does
 
