@@ -4,6 +4,10 @@ A minimal native Android camera app written in Kotlin. It takes plain photos and
 
 It uses **CameraX** and **AndroidX only** — no Google Play services, no Google Play dependencies, and no internet permission. It is built to work on Huawei phones (EMUI / HarmonyOS), realme phones and any other Android phone without Google apps.
 
+## Why this app exists
+
+MS Camera was made for a doctor working in an aesthetic clinic who uses an Android phone and needs photos with **no effects** — no beauty filter, no skin smoothing, no automatic "enhancement". Stock camera apps often apply beautification or scene processing without telling you, which hides the very skin details a clinician needs to see. This app was built from scratch for that purpose: what you see in the preview is what the camera sensor captured, and that is exactly what gets saved — plain, true-to-life photos straight into the phone's normal Gallery.
+
 ## What it does
 
 - Full 4:3 live camera preview showing the complete frame (never cropped in from the sides). In portrait the preview sits between the top buttons and the bottom controls, so zoom buttons and mode switches never cover the picture.
