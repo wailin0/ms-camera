@@ -1,0 +1,50 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">MS Camera</string>
+
+    <string name="preview_description">Camera preview</string>
+    <string name="shutter_description">Take photo</string>
+    <string name="gallery_description">Open gallery</string>
+    <string name="switch_camera_description">Switch camera</string>
+    <string name="flash_turn_on">Turn flash on</string>
+    <string name="flash_turn_off">Turn flash off</string>
+    <string name="flash_unavailable">Flash unavailable</string>
+    <string name="light_turn_on">Turn light on</string>
+    <string name="light_turn_off">Turn light off</string>
+    <string name="zoom_preset_description">Zoom %1$s</string>
+
+    <string name="permission_title">Camera access needed</string>
+    <string name="permission_message_camera">MS Camera needs camera access to take photos and record videos.</string>
+    <string name="permission_message_camera_storage">MS Camera needs camera and storage access to take photos and save photos and videos.</string>
+    <string name="permission_action_allow">Allow</string>
+    <string name="permission_action_settings">Open settings</string>
+
+    <string name="camera_unavailable_title">Camera unavailable</string>
+    <string name="camera_unavailable_message">Another app may be using the camera. Close it and try again.</string>
+    <string name="camera_unavailable_action">Try again</string>
+    <string name="no_camera_title">No camera found</string>
+    <string name="no_camera_message">This device does not have a camera MS Camera can use.</string>
+
+    <string name="photo_failed">Could not save photo</string>
+    <string name="video_failed">Could not save video</string>
+    <string name="no_gallery_app">No gallery app found</string>
+    <string name="cannot_open_settings">Could not open settings</string>
+    <string name="mic_denied_silent">Microphone permission denied — videos will be silent</string>
+
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="shutter_start_recording">Start recording</string>
+    <string name="shutter_stop_recording">Stop recording</string>
+
+    <string name="back_description">Back</string>
+    <string name="video_settings_description">Video settings</string>
+    <string name="video_settings_title">Video settings</string>
+    <string name="video_settings_resolution">RESOLUTION</string>
+    <string name="video_settings_frame_rate">FRAME RATE</string>
+    <string name="video_settings_note">Frame rate availability depends on the selected resolution and on what the device supports. 60 fps is only offered when the camera reports it.</string>
+
+    <string name="quality_uhd">4K · 2160p</string>
+    <string name="quality_fhd">1080p · Full HD</string>
+    <string name="quality_hd">720p · HD</string>
+    <string name="quality_sd">480p · SD</string>
+    <string name="fps_value">%1$d fps</string>
+</resources>
